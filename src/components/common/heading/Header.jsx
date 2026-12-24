@@ -32,9 +32,9 @@ const Header = () => {
             <li>
               <Link to="/project">Project</Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="/design">Graphic Work</Link>
-            </li>
+            </li> */}
           </ul>
           <button className="toggle" onClick={() => setClick(!click)}>
             {click ? (
