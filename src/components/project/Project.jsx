@@ -6,7 +6,7 @@ const projects = [
     description:
       "Built and deployed a full-stack MERN application for my first client, live on a custom domain.",
     tech: "MERN Stack (Frontend)",
-    link: "https://gangaartiseva.org/",
+    link: "https://gangaarti-seva.netlify.app/",
   },
   {
     title: "Interview Prep",
