@@ -47,7 +47,7 @@ const Headcontent = () => {
           </Link>
 
           <a
-            href="https://drive.google.com/file/d/1pIF5_GQnhMgNfOzVvZ_moN1OTK4LEJ0X/view?usp=sharinghttps://drive.google.com/file/d/1pIF5_GQnhMgNfOzVvZ_moN1OTK4LEJ0X/view?usp=sharing"
+            href="https://drive.google.com/file/d/1h2iTZ8YLT7bVxhnSpfvksYQUm6i5WwyI/view?usp=sharing"
             download
             className="btn-secondary"
           >
